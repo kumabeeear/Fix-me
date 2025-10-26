@@ -12,7 +12,7 @@ public class Player : MonoBehaviour
     {
         if (messageText != null)
         {
-            messageText.text = "hiahiahia";
+            messageText.text = "zzZZzZZZ";
         }
     }
 
@@ -41,7 +41,6 @@ public class Player : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        print("I have been hit");
         if (collision.gameObject.tag == "Enemy")
         {
             messageText.text = "!!!";
